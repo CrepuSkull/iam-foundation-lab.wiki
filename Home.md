@@ -87,7 +87,7 @@ IAM-Lab-Identity-Lifecycle l'opère au quotidien.
 
 ---
 
-## Retour d'expérience — VM Buildings Solutions (2020–2023)
+## Retour d'expérience — VM Buildings Solutions (2020–2025)
 
 Ce lab est le prolongement documenté d'une mission réelle.
 
